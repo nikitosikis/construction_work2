@@ -1,0 +1,218 @@
+{
+  "B3": {
+    "tube_count": 38,
+    "cad_check": {
+      "imported_solid_count": 38,
+      "valid_after_STEP_roundtrip": true,
+      "volume_mm3": 3255700.950665039,
+      "kernel": "Open CASCADE 8.0.1 (OCP)"
+    },
+    "total_centreline_length_mm": 22609.034379614885,
+    "nominal_tube_mass_kg": 25.557252462716665,
+    "mesh_volume_mm3": 3255700.9506645435,
+    "cut_list": [
+      {
+        "label": "продольная труба",
+        "length_mm": 2250.0,
+        "quantity": 6
+      },
+      {
+        "label": "поперечина",
+        "length_mm": 200.0,
+        "quantity": 18
+      },
+      {
+        "label": "связь",
+        "length_mm": 442.747,
+        "quantity": 4
+      },
+      {
+        "label": "связь",
+        "length_mm": 429.418,
+        "quantity": 4
+      },
+      {
+        "label": "связь",
+        "length_mm": 403.113,
+        "quantity": 4
+      },
+      {
+        "label": "торцевая связь",
+        "length_mm": 203.961,
+        "quantity": 2
+      }
+    ],
+    "watertight_individual_bodies": true,
+    "units": "mm",
+    "joints": "centreline reference; intersecting tubes are not mitred or fused"
+  },
+  "T250-Z": {
+    "tube_count": 82,
+    "cad_check": {
+      "imported_solid_count": 82,
+      "valid_after_STEP_roundtrip": true,
+      "volume_mm3": 3924173.8177141882,
+      "kernel": "Open CASCADE 8.0.1 (OCP)"
+    },
+    "total_centreline_length_mm": 27251.207067547548,
+    "nominal_tube_mass_kg": 30.804764469155746,
+    "mesh_volume_mm3": 3924173.817726847,
+    "cut_list": [
+      {
+        "label": "нижний пояс",
+        "length_mm": 395.0,
+        "quantity": 4
+      },
+      {
+        "label": "нижний пояс",
+        "length_mm": 380.0,
+        "quantity": 4
+      },
+      {
+        "label": "нижний пояс",
+        "length_mm": 350.0,
+        "quantity": 4
+      },
+      {
+        "label": "верхний пояс",
+        "length_mm": 395.0,
+        "quantity": 4
+      },
+      {
+        "label": "верхний пояс",
+        "length_mm": 380.0,
+        "quantity": 4
+      },
+      {
+        "label": "верхний пояс",
+        "length_mm": 350.0,
+        "quantity": 4
+      },
+      {
+        "label": "стойка",
+        "length_mm": 250.0,
+        "quantity": 14
+      },
+      {
+        "label": "раскос",
+        "length_mm": 467.467,
+        "quantity": 4
+      },
+      {
+        "label": "раскос",
+        "length_mm": 454.863,
+        "quantity": 4
+      },
+      {
+        "label": "раскос",
+        "length_mm": 430.116,
+        "quantity": 4
+      },
+      {
+        "label": "поперечина",
+        "length_mm": 200.0,
+        "quantity": 18
+      },
+      {
+        "label": "связь",
+        "length_mm": 442.747,
+        "quantity": 4
+      },
+      {
+        "label": "связь",
+        "length_mm": 429.418,
+        "quantity": 4
+      },
+      {
+        "label": "связь",
+        "length_mm": 403.113,
+        "quantity": 4
+      },
+      {
+        "label": "торцевая связь",
+        "length_mm": 320.156,
+        "quantity": 2
+      }
+    ],
+    "watertight_individual_bodies": true,
+    "units": "mm",
+    "joints": "centreline reference; intersecting tubes are not mitred or fused"
+  },
+  "R150-2": {
+    "tube_count": 108,
+    "cad_check": {
+      "imported_solid_count": 108,
+      "valid_after_STEP_roundtrip": true,
+      "volume_mm3": 4521760.245868582,
+      "kernel": "Open CASCADE 8.0.1 (OCP)"
+    },
+    "total_centreline_length_mm": 31401.112818527457,
+    "nominal_tube_mass_kg": 35.49581793006343,
+    "mesh_volume_mm3": 4521760.245867954,
+    "cut_list": [
+      {
+        "label": "нижний пояс",
+        "length_mm": 395.0,
+        "quantity": 8
+      },
+      {
+        "label": "нижний пояс",
+        "length_mm": 380.0,
+        "quantity": 8
+      },
+      {
+        "label": "нижний пояс",
+        "length_mm": 350.0,
+        "quantity": 8
+      },
+      {
+        "label": "верхний пояс",
+        "length_mm": 395.0,
+        "quantity": 8
+      },
+      {
+        "label": "верхний пояс",
+        "length_mm": 380.0,
+        "quantity": 8
+      },
+      {
+        "label": "верхний пояс",
+        "length_mm": 350.0,
+        "quantity": 8
+      },
+      {
+        "label": "стойка",
+        "length_mm": 150.0,
+        "quantity": 28
+      },
+      {
+        "label": "поперечина",
+        "length_mm": 200.0,
+        "quantity": 18
+      },
+      {
+        "label": "связь",
+        "length_mm": 442.747,
+        "quantity": 4
+      },
+      {
+        "label": "связь",
+        "length_mm": 429.418,
+        "quantity": 4
+      },
+      {
+        "label": "связь",
+        "length_mm": 403.113,
+        "quantity": 4
+      },
+      {
+        "label": "торцевая связь",
+        "length_mm": 250.0,
+        "quantity": 2
+      }
+    ],
+    "watertight_individual_bodies": true,
+    "units": "mm",
+    "joints": "centreline reference; intersecting tubes are not mitred or fused"
+  }
+}
